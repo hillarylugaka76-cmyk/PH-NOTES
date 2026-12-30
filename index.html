@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Health Course Library — created by Hillar Tech</title>
+<meta name="description" content="Read and download public health course notes, modules and past papers.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <nav><div class="brand"><span class="logo">+</span><div><strong>Public Health</strong><small>Course Library</small></div></div><span class="credit">created by Hillar Tech</span></nav>
+  <div class="hero-copy">
+    <p class="eyebrow">YEAR 1 STUDY LIBRARY</p>
+    <h1>Your public health documents, in one place.</h1>
+    <p>Open course notes, modules and past papers to read them online, or download the PDF for offline study.</p>
+    <div class="stats"><div><strong id="docCount">68</strong><span>Documents</span></div><div><strong id="unitCount">9</strong><span>Units</span></div><div><strong>PDF</strong><span>Read & download</span></div></div>
+  </div>
+</header>
+<main>
+  <section class="toolbar" aria-label="Search and filter documents">
+    <label class="search"><span>Search documents</span><input id="search" type="search" placeholder="Try PPH 102, past papers, BLS..."></label>
+    <label><span>Unit</span><select id="category"><option value="">All units</option></select></label>
+    <label><span>Type</span><select id="type"><option value="">All types</option></select></label>
+  </section>
+  <p id="resultText" class="result-text" aria-live="polite"></p>
+  <section id="grid" class="grid"></section>
+  <p id="empty" class="empty" hidden>No document matches your search.</p>
+</main>
+<footer><strong>Public Health Course Library</strong><span>created by Hillar Tech</span></footer>
+<div id="reader" class="reader" hidden>
+  <div class="reader-bar"><strong id="readerTitle"></strong><div><a id="readerDownload" class="button secondary" download>Download PDF</a><button id="closeReader" class="button">Close</button></div></div>
+  <iframe id="readerFrame" title="PDF reader"></iframe>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
